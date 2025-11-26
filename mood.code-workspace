@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../25fall/Intro_AI/py"
+		},
+		{
+			"path": "../25fall/Data Structure/codecpp"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"1012": "cpp",
+			"1023": "cpp",
+			"iostream": "cpp",
+			"iosfwd": "cpp"
+		}
+	}
+}
